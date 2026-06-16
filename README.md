@@ -154,10 +154,10 @@ Must-have:
 
 ## Documentation
 
-- `/home/runner/work/agent-ops-platform/agent-ops-platform/docs/ARCHITECTURE.md`
-- `/home/runner/work/agent-ops-platform/agent-ops-platform/docs/EVALS.md`
-- `/home/runner/work/agent-ops-platform/agent-ops-platform/docs/DECISIONS.md`
-- `/home/runner/work/agent-ops-platform/agent-ops-platform/docs/SECURITY.md`
+- `docs/ARCHITECTURE.md`
+- `docs/EVALS.md`
+- `docs/DECISIONS.md`
+- `docs/SECURITY.md`
 
 ## Success criteria
 A reviewer should quickly see strong understanding of:
